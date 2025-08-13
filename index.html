@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Routine of Desh Banda</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        header {
+            background-color: #0a1f44;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        header p {
+            margin: 5px 0 0;
+            font-size: 1.2rem;
+            color: #ffd700;
+        }
+        nav {
+            background: #142850;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+        nav a:hover {
+            color: #ffd700;
+        }
+        .section {
+            padding: 40px 20px;
+            max-width: 1100px;
+            margin: auto;
+            opacity: 1;
+            transition: opacity 0.4s ease-in-out;
+        }
+        .hidden {
+            display: none;
+        }
+        .section h2 {
+            text-align: center;
+            color: #0a1f44;
+            margin-bottom: 20px;
+        }
+        .featured {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .featured img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .updates {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .update-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .update-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        .update-card div {
+            padding: 15px;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+        }
+        .gallery img {
+            width: 100%;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+        footer {
+            background-color: #0a1f44;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 0.9rem;
+        }
+        a {
+            color: #ffd700;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Routine of Desh Banda</h1>
+        <p>Latest News & Updates from Across the Nation</p>
+    </header>
+
+    <nav>
+        <a onclick="showAllSections()">Home</a>
+        <a onclick="showSection('about')">About</a>
+        <a onclick="showSection('contact')">Contact</a>
+    </nav>
+
+    <section class="section featured" id="featured">
+        <h2>Featured News</h2>
+        <img src="featured-news.jpg" alt="Featured News">
+        <p><strong>Breaking:</strong> Your top news headline goes here with a short summary...</p>
+    </section>
+
+    <section class="section" id="about">
+        <h2>About Us</h2>
+        <p style="text-align: center; max-width: 800px; margin: auto;">
+            Routine of Desh Banda brings you real-time news, trending updates, and verified stories from across Nepal and beyond. Stay informed with our quick updates, photos, and engaging coverage.
+        </p>
+    </section>
+
+    <section class="section" id="updates">
+        <h2>Latest Updates</h2>
+        <div class="updates">
+            <div class="update-card">
+                <img src="news1.jpg" alt="News 1">
+                <div>
+                    <h3>Sport News</h3>
+                    <p>Top End T20 series is starting tomorrow in Australia & Nepal will play first match on August 15. 😍🇳🇵</p>
+                    <img src="https://scontent.fbwa1-1.fna.fbcdn.net/v/t39.30808-6/531399767_1154468340048394_8265911974747688378_n.jpg?_nc_cat=1&ccb=1-7&_nc_sid=833d8c&_nc_ohc=xdB9PoNEPY4Q7kNvwFxJoK7&_nc_oc=AdkOCsPx1gZdHN5zv7XrWVM5wPbNkX-leiVs7c0QH7AW2bNd-gzWTXyIUGZzznZjl3wrpjIYxDZvYZrk6PTRqNz7&_nc_zt=23&_nc_ht=scontent.fbwa1-1.fna&_nc_gid=lQGiTFgKhsOG-wixgIXZpQ&oh=00_AfUaiGYQegIuut62gTWc3BrcIXKNkwlA8pBU6g6Fx_hRew&oe=68A2A6CD" alt="News1">
+                </div>
+            </div>
+            <div class="update-card">
+                <img src="news2.jpg" alt="News 2">
+                <div>
+                    <h3>News Headline 2</h3>
+                    <p>Match Day: UEFA Super cup final between PSG and Tottenham is happening tonight.</p>
+                      <figure>
+        <img src="https://scontent.fbwa1-1.fna.fbcdn.net/v/t39.30808-6/533389685_1154199443408617_5400387826619821494_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=1&ccb=1-7&_nc_sid=833d8c&_nc_ohc=SBs_Ese3vuIQ7kNvwG9uR_u&_nc_oc=AdkhVtFG2moHMla1ExkGHhuGE22Y7hTl4fL4q1L_7EB0SrKT3LJe59jq7WhrdJMEp3zmEMSfJLX-OaEboG4YcCcr&_nc_zt=23&_nc_ht=scontent.fbwa1-1.fna&_nc_gid=RTtNeb3jMNVUq4nkDkxmQw&oh=00_AfW2LoRhc1JBCKIGIzHQr9K2NB8IHqEvs_eCMbLtzeDXhg&oe=68A2470B" alt="News 2">
+         </figure>
+                </div>
+            </div>
+            <div class="update-card">
+                <img src="news3.jpg" alt="News 3">
+                <div>
+                  
+                    <p>Reminder: कक्षा १२ काे रिटोटल गर्ने अन्तिम मिति भोलि २९ गते रहेको छ। ❤️</p>
+                     <figure>
+        <img src="https://scontent.fbwa1-1.fna.fbcdn.net/v/t39.30808-6/514408239_1317556369763050_4750630519852422736_n.jpg?stp=cp6_dst-jpegr_s720x720_tt6&_nc_cat=107&ccb=1-7&_nc_sid=833d8c&_nc_ohc=xXHyAdpUCpgQ7kNvwH_mquX&_nc_oc=Adn4BnfLICSO62w2EceftD78-Uxcy9c5Z8V3xHu_tZ3xGGODA1PCfgIg9LqWDKkGBk2zWhdMu_SKZ-zRbzdpFEsG&_nc_zt=23&se=-1&_nc_ht=scontent.fbwa1-1.fna&_nc_gid=tuPvLmWT0_szQz-t-wH-5w&oh=00_AfVdpntp5r-wZgPKwxBaToXOQz0uwW9lNMk0fyOQh4YVlg&oe=68A27982" alt="News 2">
+        
+    </figure>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="gallery">
+        <h2>Photo Gallery</h2>
+        <div class="gallery">
+            <img src="https://scontent.fbwa1-1.fna.fbcdn.net/v/t39.30808-6/484294995_1039320644892425_85842754721057885_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ytp2i1jnNRIQ7kNvwHo1dCH&_nc_oc=AdkUX9XMGihANhr7nCIRIwJndgVt-Ft1rfXvKfXtu9Eevg-OiIuPMkHBa4Ty4WuHcVKD6Mi-JBABGqklqBcYtDFk&_nc_zt=23&_nc_ht=scontent.fbwa1-1.fna&_nc_gid=E3EEz6t6WPWHYWMMbKhE6w&oh=00_AfVu1AG6zZG13q6_AYEbQ8tRGYeJZjiCYCIlrIpvi9mHGA&oe=68A27054" alt="Gallery 1">
+        <img src="https://scontent.fbwa1-1.fna.fbcdn.net/v/t39.30808-6/488712956_1049481190547110_6195356404523559198_n.jpg?stp=dst-jpg_p180x540_tt6&_nc_cat=101&ccb=1-7&_nc_sid=833d8c&_nc_ohc=3M2TDPiGv4sQ7kNvwEiL3Rr&_nc_oc=AdnES-WExVNZjU4gGiP-XAaefqvxPKAdYVlJ39f45eH9Lu13OIUXWJzkzFi_UPQbvjoS3LO5QTuq5Jt-2D9zMnWE&_nc_zt=23&_nc_ht=scontent.fbwa1-1.fna&_nc_gid=ZytLOxQ73kMNVJzJk_CLaQ&oh=00_AfWf3E56W1WT3aOY8LsoV23kUjT62YYDIkG-WmGkB8c4yQ&oe=68A25C89" alt="Gallery 2">
+
+            <img src="gallery3.jpg" alt="Gallery 3">
+            <img src="gallery4.jpg" alt="Gallery 4">
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <h2>Contact Us</h2>
+        <p style="text-align: center;">
+            📍 Location: Butwal, Nepal <br>
+            📞 Phone: +977-9867459156 <br>
+            📧 Email: <a href="mailto:bbinodshrestha328@gmail.com">bbinodshrestha328@gmail.com</a> <br>
+            🌐 Facebook: <a href="https://www.facebook.com/profile.php?id=61578190258849" target="_blank">Visit our page</a> <br>
+             Instragram: <a href="https://www.instagram.com/routineofdeshbanda?igsh=NGtyOHc3OTVmY3Nl" target="_blank">Instragram</a>
+        </p>
+    </section>
+
+    <footer>
+        &copy; 2025 Routine of Desh Banda. All Rights Reserved.
+    </footer>
+
+    <script>
+        function showSection(id) {
+            document.querySelectorAll(".section").forEach(sec => sec.classList.add("hidden"));
+            document.getElementById(id).classList.remove("hidden");
+        }
+        function showAllSections() {
+            document.querySelectorAll(".section").forEach(sec => sec.classList.remove("hidden"));
+        }
+    </script>
+
+</body>
+</html>
